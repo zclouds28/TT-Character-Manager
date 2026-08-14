@@ -1,0 +1,9 @@
+{
+    "display_name": "角色卡管理器",
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Community",
+    "version": "2.7.0",
+    "auto_update": false,
+    "loading_order": 100
+}
